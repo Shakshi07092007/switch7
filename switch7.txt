@@ -1,0 +1,18 @@
+#include<stdio.h>
+intmain(){
+intc; floata,r,b,h,l,w;
+printf("1circle 2tinangle 3rectanglr:");
+scaf("%d",&c);
+switch(c){
+case1:scanf("%f",&r0;a=3.1416*r*r;
+printf("area=%2f",a);
+break;
+case2:sacnf("%f%f",&b&h);a=0.5*b*h;
+printf('area=52f",a);
+break;
+case3:scanf("%f%f",&l&w);a=l*w;
+printf("area=%2f",a);
+break;
+default:printf("invaild");
+}
+}
